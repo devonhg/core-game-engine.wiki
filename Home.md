@@ -11,6 +11,8 @@ This overview is broken up based on the "scenes" that are set up as part of the 
 
 When you first boot the game, you can have a gallery of images be displayed. These can credit your studios/supporters, show messages, anything you want. 
 
+[View More Info](https://github.com/devonhg/core-game-engine/wiki/Intro-and-Credits)
+
 ### Title Screen
 
 The title screen is, well, the title screen of your game. It's very basic to start, but can be modified easily as it's just simply a collection of buttons that move the player to various scenes. 
